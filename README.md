@@ -105,7 +105,7 @@ I believe consistency and hands-on projects are the best way to become a better 
 
 <!-- Add your LinkedIn URL here -->
 
-<a href="#">
+<a href="https://linkedin.com/in/nitish-kumar-456b4b384">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 </p>
