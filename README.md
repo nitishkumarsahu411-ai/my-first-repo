@@ -74,15 +74,7 @@ A hyper-local service marketplace concept designed to connect users with nearby 
 
 ---
 
-## 📊 GitHub Stats
 
-<p>
-<img src="https://github-readme-stats.vercel.app/api?username=nitishkumarsahu411-ai&show_icons=true&theme=tokyonight&hide_border=true" />
-</p>
-
-<p>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=nitishkumarsahu411-ai&theme=tokyonight&hide_border=true" />
-</p>
 
 ---
 
